@@ -33,9 +33,9 @@ service:
 <a name="T6DHp"></a> 
 ## 效果
 采样前
-![采样前](./assets/sampling-pre.png)
+![采样前](https://github.com/laziobird/otel-collector-java/blob/main/assets/sampling-pre.png)
 只采样异常链路
-![只采样异常链路](./assets/sampling.png)
+![只采样异常链路](https://github.com/laziobird/otel-collector-java/blob/main/assets/sampling.png)
 
 ## 联系
 如果有什么疑问和建议，欢迎提交issues，我会第一时间回复
