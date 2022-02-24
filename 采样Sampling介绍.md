@@ -32,9 +32,9 @@ service:
 ```
 <a name="T6DHp"></a> 
 ## 效果
-采样前
+### 采样前
 ![采样前](https://github.com/laziobird/otel-collector-java/blob/main/assets/sampling-pre.png)
-只采样异常链路
+### 只采样异常链路
 ![只采样异常链路](https://github.com/laziobird/otel-collector-java/blob/main/assets/sampling.png)
 
 ## 联系
