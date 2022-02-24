@@ -31,7 +31,11 @@ service:
       exporters: [jaeger]
 ```
 <a name="T6DHp"></a> 
-## Documentation
-[https://github.com/open-telemetry/opentelemetry-java-instrumentation](https://github.com/open-telemetry/opentelemetry-java-instrumentation)<br />[https://www.jaegertracing.io/docs/1.29/getting-started/](https://www.jaegertracing.io/docs/1.29/getting-started/)<br />[https://opentelemetry.io/docs/](https://opentelemetry.io/docs/)<br />[https://github.com/open-telemetry/opentelemetry-java](https://github.com/open-telemetry/opentelemetry-java/blob/main/sdk-extensions/autoconfigure/README.md#otlp-exporter-both-span-and-metric-exporters)<br />[https://github.com/open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector)
+## 效果
+采样前
+![采样前](./assets/sampling-pre.png)
+只采样异常链路
+![只采样异常链路](./assets/sampling.png)
+
 ## 联系
 如果有什么疑问和建议，欢迎提交issues，我会第一时间回复
